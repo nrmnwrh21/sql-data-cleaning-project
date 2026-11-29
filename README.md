@@ -46,14 +46,21 @@ Why cleaning matters: before cleaning, completed revenue for Johor Bahru would b
 
 ## Screenshots
 
-Add screenshots here, for example:
+RESULTS OF MESSY CITIES
 
-```
-screenshots/p3_messy_cities.png
-screenshots/p3_rows_before_after.png
-screenshots/p3_reject_reasons.png
-screenshots/p3_revenue_by_city.png
-```
+<img width="215" height="351" alt="image" src="https://github.com/user-attachments/assets/279298fb-c0f8-493e-80f6-e3d90199f4f0" />
+
+RESULTS OF ROWS BEFORE AND AFTER
+
+<img width="250" height="57" alt="image" src="https://github.com/user-attachments/assets/e6eddfc4-c21c-4687-b06f-337a9a8abf80" />
+
+RESULTS OF REJECTION REASONS
+
+<img width="261" height="194" alt="image" src="https://github.com/user-attachments/assets/9b3b1d2a-393b-40db-97af-0ce73603df29" />
+
+RESULTS OF REVENUE BY CITY
+
+<img width="233" height="163" alt="image" src="https://github.com/user-attachments/assets/d0df3ea3-419c-4735-a1d8-917faaf05e6a" />
 
 ## How to run
 
