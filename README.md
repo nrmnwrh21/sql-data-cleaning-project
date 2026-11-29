@@ -83,5 +83,5 @@ RESULTS OF REVENUE BY CITY
 
 ## Author
 
-Nur Muunawwarah | Computer Engineering graduate with database engineering internship experience
+Nur Munawwarah | Computer Engineering graduate with database engineering internship experience
 | nurmunawwarah1@gmail.com
