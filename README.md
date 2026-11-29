@@ -83,5 +83,5 @@ RESULTS OF REVENUE BY CITY
 
 ## Author
 
-[Your name] | Computer Engineering graduate with database engineering internship experience
-[LinkedIn or contact link]
+Nur Muunawwarah | Computer Engineering graduate with database engineering internship experience
+| nurmunawwarah1@gmail.com
